@@ -1,0 +1,18 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / Remotion
+remotion_overlays/node_modules/
+remotion_overlays/out/
+remotion_overlays/.remotion/
+
+# Local caches, logs, and temporary outputs
+_cache/
+_logs/
+_ai_studio_cache/
+*.blend1
+*.log
+.DS_Store
